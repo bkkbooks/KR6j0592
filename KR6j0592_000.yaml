@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0592/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說善夜經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1362.xml
+    old_id: T21n1362
+hash: sha256:cd9b1938caea4dafe417aa11d5f4b154a27798da218bcfa741eb1fdf9d674b4d

@@ -1,0 +1,48 @@
+canonical_identifier: bkk:krp/KR6j0592/v1
+canonical_location: https://kanripo.org/bkk/KR6j0592/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說善夜經
+  identifiers:
+    alt_id:
+    - T21n1362
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1362.xml
+    old_id: T21n1362
+  edition:
+    short: bkk
+editions:
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0592_000.yaml, hash: 'sha256:cd9b1938caea4dafe417aa11d5f4b154a27798da218bcfa741eb1fdf9d674b4d'}
+  - {seq: 1, filename: KR6j0592_001.yaml, hash: 'sha256:1132810d5b24372650bb03846c368696641ff0e60464125a583f677fe68ec091'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0592_001.markers.yaml, hash: 'sha256:66f483f47ee389083ec4ad167a251218324ad47dbc9b5b26ca9005752868af6d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0592_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1177
+  label: 佛說善夜經一卷
+  type: juan
+  level: 1
+hash: sha256:2cbfe15fee54d1592ebc8f4446ffcad8a5cea13701b0e72458a9285ca39eaf97
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
