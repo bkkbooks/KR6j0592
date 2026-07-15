@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0592/v1
 canonical_location: https://kanripo.org/bkk/KR6j0592/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說善夜經
   identifiers:
@@ -28,10 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0592_000.yaml, hash: 'sha256:cd9b1938caea4dafe417aa11d5f4b154a27798da218bcfa741eb1fdf9d674b4d'}
-  - {seq: 1, filename: KR6j0592_001.yaml, hash: 'sha256:e4f5190abfd8286c0319d9a44cd6cd0cf0f3f421ab01d586ae94ed73cdd026cf'}
+  - {seq: 1, filename: KR6j0592_001.yaml, hash: 'sha256:92a66b838467b2b3b1334a63e217547d7315958f521681fadcefcf5121929637'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0592_000.markers.yaml, hash: 'sha256:148acdf7881802602e4ee91de703f3f04ce430e35752af6296aaa5a80b012a59'}
-  - {seq: 1, role: markers, filename: assets/KR6j0592_001.markers.yaml, hash: 'sha256:6d3f8b5d23fa796145f02706a5978a835a57c42dbec8558c921be37acf7e4f89'}
+  - {seq: 1, role: markers, filename: assets/KR6j0592_001.markers.yaml, hash: 'sha256:714966c9bd48923d898c1a76606a70ae29e232263c5aa77ba27f2acf6f7bf02b'}
 table_of_contents:
 - ref:
     seq: 1
@@ -43,4 +43,7 @@ table_of_contents:
   label: 佛說善夜經一卷
   type: juan
   level: 1
-hash: sha256:278779b5deedb0442089f4d99b90706a5034887f24755c5262d0c36b7a94c7bf
+hash: sha256:607bb76a653059541a3c1b24c7f5061fc087bf13d37c8cf37a7747af0e3d1293
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
